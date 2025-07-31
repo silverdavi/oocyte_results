@@ -1,0 +1,71 @@
+%Version 3.1 December 2024 - Auto-compiled
+% Oocyte Quality Assessment and IVF Counseling Framework
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[pdflatex,sn-basic]{sn-jnl}% Basic Springer Nature Reference Style
+
+%%%% Standard Packages
+\usepackage[T1]{fontenc}% Font encoding for proper character display
+\usepackage[utf8]{inputenc}% Input encoding
+\usepackage{graphicx}%
+\usepackage{multirow}%
+\usepackage{amsmath,amssymb,amsfonts}%
+\usepackage{amsthm}%
+\usepackage{mathrsfs}%
+\usepackage{xcolor}%
+\usepackage{textcomp}%
+\usepackage{booktabs}%
+\usepackage{algorithm}%
+\usepackage{algorithmicx}%
+\usepackage{algpseudocode}%
+\usepackage{listings}%
+\usepackage{float}%
+\usepackage{subfig}%
+\usepackage{natbib}%
+\usepackage{url}%
+\usepackage{hyperref}%
+
+\raggedbottom
+
+\begin{document}
+
+\title[Data-Driven ART Counseling]{Data-Driven ART Counseling: Integrating Oocyte Quality Assessment with Personalized Cycle Predictions}
+
+\author[1]{\fnm{Gilad} \sur{Rave}}\email{gilad.rave@rhea-fertility.com}
+\author[1]{\fnm{Taher} \sur{Odeh}}\email{taher@rhea-fertility.com}
+\author[1]{\fnm{Riska} \sur{Fadilla}}\email{riska.fadilla@rhea-fertility.com}
+\author[1]{\fnm{Cynthia} \sur{Hudson}}\email{cynthiahudson@mac.com}
+\author*[1]{\fnm{David H.} \sur{Silver}}\email{david.silver@rhea-fertility.com}
+
+\affil*[1]{\orgdiv{Rhea Labs}, \orgname{Rhea Fertility}, \orgaddress{\city{Singapore}, \country{Singapore}}}
+
+\abstract{Assisted reproductive technology (ART) counseling often relies on population-based statistics that fail to reflect individual variability in cycle outcomes and oocyte quality. We present a dual-model framework that integrates parametric IVF cycle simulation with data-driven oocyte assessment to support personalized counseling. The parametric calculator models the full IVF process, incorporating age-specific AMH percentiles, optional follicle count data, stage-specific attrition rates, and patient-specific factors such as BMI and health conditions. For oocyte quality assessment, we developed a Vision Transformer model trained on 702 post-ICSI images from a publicly available time-lapse embryo dataset. The calculator enables multi-cycle outcome projections with transparent clinical logic. The quality model achieves a Pearson correlation of 0.42 with blastulation outcomes and 71.1\% classification accuracy, with 97.6\% sensitivity for identifying viable candidates. Together, these tools provide interpretable, evidence-based decision support for clinicians, with performance levels suitable for responsible clinical deployment.}
+
+\keywords{ART counseling, oocyte quality assessment, Vision Transformer, parametric modeling, reproductive medicine, artificial intelligence, ICSI, blastulation prediction}
+
+\maketitle
+
+\input{sections/introduction}
+\input{sections/methods}  
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusion}
+
+\section*{Author Contributions}
+G.R. implemented the Vision Transformer model, conducted cross-validation experiments, and led model training and validation as well as with manuscript preparation. D.H.S. conceived the study, designed the dual-model framework, developed the parametric calculator, led most experimental implementation and statistical testing, and supervised manuscript preparation. T.O. \& R.F. assisted with design and development of the user-interfaces and the web applications presented in the paper and with manuscript preparation. C.H. provided clinical expertise, reviewed methodology for clinical applicability, and contributed to manuscript preparation. All authors read and approved the final manuscript.
+
+\section*{Acknowledgments}
+This study utilized the publicly available time-lapse embryo dataset from Gomez et al. (2022), accessible via Zenodo (DOI: 10.5281/zenodo.6390798). We acknowledge the original data contributors and the research community for making this valuable dataset openly available. This research received no specific grant funding from any agency in the public, commercial, or not-for-profit sectors.
+
+\section*{Competing Interests}
+All authors are affiliated with Rhea Labs (Rhea Fertility) and declare potential commercial interests in the technologies described. The parametric calculator and oocyte assessment framework represent proprietary methodologies developed at Rhea Labs. All authors declare no other financial or non-financial competing interests.
+
+\section*{Data Availability}
+The datasets analyzed during this study are publicly available in the Zenodo repository: Gomez, T. et al. A time-lapse embryo dataset for morphokinetic parameter prediction. Zenodo \url{https://zenodo.org/records/6390798} (2022). All processed data generated during this study are included in this published article and its supplementary information files.
+
+\section*{Code Availability}
+The underlying code for this study is not publicly available for proprietary reasons but may be made available to qualified researchers on reasonable request from the corresponding author.
+
+\bibliography{references}
+
+\end{document} 
