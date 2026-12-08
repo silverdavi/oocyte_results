@@ -261,20 +261,13 @@ def create_roc_comparison_plot(data, output_dir):
     # Add performance text with quantitative significance
     # Statistical significance test: CV AUCs vs Shuffle AUCs
     statistic, p_value = stats.mannwhitneyu(validation_aucs, shuffle_aucs, alternative='greater')
-    
-    # Effect size (Cohen's d)
-    pooled_std = np.sqrt(((len(validation_aucs)-1)*np.var(validation_aucs, ddof=1) + 
-                         (len(shuffle_aucs)-1)*np.var(shuffle_aucs, ddof=1)) / 
-                        (len(validation_aucs) + len(shuffle_aucs) - 2))
-    cohens_d = (np.mean(validation_aucs) - np.mean(shuffle_aucs)) / pooled_std
-    
-    # Format p-value
+
     if p_value < 0.001:
         p_str = "p < 0.001"
     else:
         p_str = f"p = {p_value:.3f}"
-    
-    textstr = f'Model Performance:\n• CV median AUC: {np.median(validation_aucs):.3f}\n• CV range: {np.min(validation_aucs):.3f}-{np.max(validation_aucs):.3f}\n• vs Shuffle: {p_str}\n• Effect size (d): {cohens_d:.2f}'
+
+    textstr = f'Model Performance:\n• CV median AUC: {np.median(validation_aucs):.3f}\n• CV range: {np.min(validation_aucs):.3f}-{np.max(validation_aucs):.3f}\n• vs Shuffle: {p_str}'
     props = dict(boxstyle='round', facecolor='lightblue', alpha=0.8)
     ax.text(0.02, 0.6, textstr, transform=ax.transAxes, fontsize=10,
             verticalalignment='top', bbox=props)

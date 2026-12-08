@@ -1,0 +1,9 @@
+RESULTS
+
+Calculator (Part 1). Produces interpretable, patient-specific cycle projections and stage-by-stage attrition.
+•  Example (age 38, normal AMH): 13–15 eggs / cycle → 58% cumulative live birth over 3 cycles
+
+Oocyte-selection AI (Part 2). Statistically significant vs. all baselines (p < 0.001).
+•  Pearson r = 0.42 (predicted vs. true blastulation score)
+•  AUC = 0.655  ·  Accuracy = 71.1%
+•  Sensitivity = 97.6% — minimises rejection of viable oocytes

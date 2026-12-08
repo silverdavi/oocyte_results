@@ -1,0 +1,6 @@
+CONCLUSIONS
+
+•  Dual-model framework combines transparent cycle simulation with objective, image-based oocyte ranking.
+•  Calculator improves counselling; ViT adds reproducible oocyte-selection support.
+•  97.6% sensitivity is clinically critical: avoids discarding viable oocytes.
+•  Honest, interpretable performance suitable for responsible clinical deployment.

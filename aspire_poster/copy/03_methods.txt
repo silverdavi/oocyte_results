@@ -1,0 +1,5 @@
+METHODS
+
+Calculator (Part 1). Transparent mathematical model simulating the full cycle: retrieval → freeze → thaw → fertilisation → embryo → implantation → live birth. Inputs: age, AMH (age-adjusted percentile), optional AFC (ORPI), BMI, ethnicity, PCOS/endometriosis. Outputs multi-cycle projections (1–3 cycles).
+
+Oocyte-selection AI (Part 2). ViT-Base/16 (86 M params) trained on 702 post-ICSI oocyte images (Gomez et al. 2022) to predict blastulation. 8-fold stratified cross-validation; compared against random, majority-class, and label-shuffle baselines.

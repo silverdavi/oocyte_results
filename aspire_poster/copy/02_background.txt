@@ -1,0 +1,6 @@
+BACKGROUND
+
+ART counselling relies on population averages that ignore patient-level variability in ovarian reserve and oocyte quality. We built a two-part decision-support system:
+
+•  Parametric IVF calculator — personalises cycle outcomes
+•  Vision Transformer (ViT) oocyte-selection model — ranks individual oocytes by blastulation potential
