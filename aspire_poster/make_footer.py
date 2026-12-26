@@ -9,7 +9,7 @@ from pathlib import Path
 
 ASSETS = Path.home() / ".cursor/projects/Users-davidsilver-dev-papers-oocyte-results/assets"
 QR_PATH = ASSETS / "qr-code-f4decbc7-a894-47dd-885c-df6c21020634.png"
-OUT_DIR = Path("/Users/davidsilver/dev/papers/oocyte_results/aspire_poster")
+OUT_DIR = Path(__file__).resolve().parent
 
 # 4:1 banner. Design resolution: 3200 x 800 (print-quality at poster scale).
 W, H = 3200, 800

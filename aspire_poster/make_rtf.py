@@ -6,7 +6,7 @@ Bold and bullets are preserved; font + size inherit from the destination text bo
 
 from pathlib import Path
 
-OUT = Path("/Users/davidsilver/dev/papers/oocyte_results/aspire_poster/copy")
+OUT = Path(__file__).resolve().parent / "copy"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
